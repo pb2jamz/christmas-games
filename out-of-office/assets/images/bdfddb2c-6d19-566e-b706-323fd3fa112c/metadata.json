@@ -1,0 +1,11 @@
+{
+  "id": "bdfddb2c-6d19-566e-b706-323fd3fa112c",
+  "name": "ancient mossy stone jungle temple ruins entrance with vines",
+  "prompt": "ancient mossy stone jungle temple ruins entrance with vines and fossil carvings, RPG building",
+  "width": 160,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

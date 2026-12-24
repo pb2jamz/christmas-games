@@ -1,0 +1,11 @@
+{
+  "id": "59e89eb5-55cd-5c27-bd45-27f21b85f810",
+  "name": "paper food tray of totchos: tater tots covered in melted nac",
+  "prompt": "paper food tray of totchos: tater tots covered in melted nacho cheese, jalapenos, sour cream, salsa, delicious food icon",
+  "width": 64,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

@@ -1,0 +1,11 @@
+{
+  "id": "38976aa1-e672-5862-a638-5fe87cdd1cab",
+  "name": "futuristic sci-fi space ride building with neon lights and r",
+  "prompt": "futuristic sci-fi space ride building with neon lights and rocket on top, theme park attraction, RPG building",
+  "width": 128,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

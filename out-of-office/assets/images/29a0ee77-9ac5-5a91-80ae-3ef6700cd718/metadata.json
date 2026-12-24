@@ -1,0 +1,11 @@
+{
+  "id": "29a0ee77-9ac5-5a91-80ae-3ef6700cd718",
+  "name": "round stone lobby water fountain with blue water spraying, c",
+  "prompt": "round stone lobby water fountain with blue water spraying, cream stone basin, RPG prop",
+  "width": 96,
+  "height": 96,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

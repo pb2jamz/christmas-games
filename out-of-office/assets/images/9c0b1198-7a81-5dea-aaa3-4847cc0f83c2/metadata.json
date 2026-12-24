@@ -1,0 +1,11 @@
+{
+  "id": "9c0b1198-7a81-5dea-aaa3-4847cc0f83c2",
+  "name": "clockwork parade master boss: brass wind-up toy marching ban",
+  "prompt": "clockwork parade master boss: brass wind-up toy marching band leader with gears, drum chest and big key on back, cartoon, front view",
+  "width": 112,
+  "height": 112,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

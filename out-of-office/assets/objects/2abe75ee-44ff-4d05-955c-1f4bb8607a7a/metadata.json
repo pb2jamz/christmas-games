@@ -1,0 +1,22 @@
+{
+  "group_id": "ef7bd3f5-684e-43e0-91c7-41b60b4ca187",
+  "states": [
+    {
+      "id": "2abe75ee-44ff-4d05-955c-1f4bb8607a7a",
+      "name": "base",
+      "folder": "base",
+      "directions": [
+        "east",
+        "west",
+        "north",
+        "south",
+        "north-east",
+        "north-west",
+        "south-east",
+        "south-west"
+      ],
+      "animations": {}
+    }
+  ],
+  "export_version": "3.0"
+}

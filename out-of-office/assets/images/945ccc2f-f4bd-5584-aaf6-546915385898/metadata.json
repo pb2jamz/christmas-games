@@ -1,0 +1,11 @@
+{
+  "id": "945ccc2f-f4bd-5584-aaf6-546915385898",
+  "name": "single hotel bed with white pillow and teal blanket, wooden",
+  "prompt": "single hotel bed with white pillow and teal blanket, wooden headboard, top-down RPG furniture",
+  "width": 48,
+  "height": 80,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

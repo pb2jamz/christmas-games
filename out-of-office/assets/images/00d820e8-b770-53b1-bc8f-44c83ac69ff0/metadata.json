@@ -1,0 +1,11 @@
+{
+  "id": "00d820e8-b770-53b1-bc8f-44c83ac69ff0",
+  "name": "breakfast buffet table with trays of pancakes, eggs, fruit,",
+  "prompt": "breakfast buffet table with trays of pancakes, eggs, fruit, bacon and a coffee urn, white tablecloth, top-down RPG prop",
+  "width": 128,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

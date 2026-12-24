@@ -1,0 +1,11 @@
+{
+  "id": "ff92e629-710f-5056-86e5-9bbe3cf562f8",
+  "name": "tropical potted palm plant in a cream ceramic pot, RPG prop",
+  "prompt": "tropical potted palm plant in a cream ceramic pot, RPG prop",
+  "width": 48,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

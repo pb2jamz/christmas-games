@@ -1,0 +1,11 @@
+{
+  "id": "3cb548d2-0b36-59ff-87bc-c43a6127086f",
+  "name": "cute invented jungle creature: small round fluffy orange and",
+  "prompt": "cute invented jungle creature: small round fluffy orange and teal lemur-parrot hybrid with big eyes and leaf tail, cartoon",
+  "width": 48,
+  "height": 48,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

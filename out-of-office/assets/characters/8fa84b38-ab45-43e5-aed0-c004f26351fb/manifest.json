@@ -1,0 +1,71 @@
+{
+  "id": "8fa84b38-ab45-43e5-aed0-c004f26351fb",
+  "name": "Create Nik, a middle-aged blonde woman for Out of Office, a colorful modern pixel-art adventure RPG.\n\nAPPEARANCE:\n- Blonde shoulder-length hair with natural volume\n- Friendly, confident, expressive face\n- Natural middle-aged adult proportions\n- Average adult build, not overly thin or muscular\n- Casual, comfortable vacation clothing\n- Coral or muted blue short-sleeved shirt\n- Navy casual shorts\n- Comfortable walking sneakers\n- Practical vacation accessories\n\nPERSONALITY:\n- Adventurous, confident, quick-thinking\n- The agile sword-fighting leader of three siblings\n- Playful sense of humor\n- Expressive reactions to her siblings' ridiculous adventures\n\nART STYLE:\n- Match the provided PB and Kat PixelLab sprites\n- Modern detailed pixel-art RPG\n- Low top-down perspective\n- Consistent pixel density, outlines and shading\n- Clear silhouette and readable facial features\n- Natural adult proportions, not chibi\n\nTECHNICAL:\n- 64x64 pixel sprite\n- Transparent background\n- Full-body character\n- Eight directional views\n- Suitable for walking and idle animations\n- Vacation outfit only, no sword or armor yet\n\nPreserve her appearance consistently across every direction. Do not make her brunette. Do not make her look like a teenager.",
+  "group_id": "7a9c7c32-b0b7-44e1-9838-a855705b1cc9",
+  "atlas_key": "char-8fa84b38-ab45-43e5-aed0-c004f26351fb",
+  "runtime_helper": "website/src/shared/animation.ts",
+  "usage": [
+    "Read this file before choosing character states or animation clip names.",
+    "Animation name is the exact physical clip key. display_name and source_name describe it; aliases are semantic role hints only.",
+    "Resolve the exact stateFolder and clipName with the resolver this file exports \u2014 resolveCharacterAnimation(manifest, candidates, { state?, direction? }), or selectCharacterState(...) where that is what it exports.",
+    "Prefer an exact user-requested display name or clip name before generic roles such as idle, walk, run, jump, or attack.",
+    "CharacterAgent resolves idle, movement, and attack clips across the full manifest and switches state folders automatically.",
+    "Rotations are static poses only. Use animator.setPose(...) or characterRotationFrameName(...) for a deliberate static pose; setClip('idle', ...) always means a real animated idle clip.",
+    "resolveCharacterAnimation(...) and chooseClip(...) return undefined when no clip matches. Handle that explicitly; never silently replace a missing animation with rotations.",
+    "For simple roaming/walking NPCs, use CharacterAgent instead of custom straight-line movement. Its built-in roaming picks walkable targets and follows A* paths around blockers.",
+    "For autonomous movement, update movement/pathing before choosing the animation direction. Direction should come from actual movement after collision/sliding, not only the intended path target. Do not cache a facing direction before followPath/collision movement and reuse it for setClip.",
+    "If using setDirection as a temporary facing lock, do not call it again after releasing movement/facing control in the same update branch.",
+    "CharacterAgent owns the visible sprite as agent.sprite. Do not create a separate scene.add.sprite for the same character.",
+    "Keep each character controller or agent in the scene update loop for any movement or animation changes.",
+    "When adding behavior to a specific NPC, use explicit references or agent.role/agent.id. Do not infer identity from array position or agent.atlasKey.includes(name); atlas keys are UUID-based.",
+    "For dialogue portraits, use states[].portrait.path when present. Build the URL with characterAssetUrl(characterId, path) from the runtime helper.",
+    "For portrait lip-sync/vocal animation, use states[].vocal_animation.path when present. It is a grid with moods as rows and visemes as columns.",
+    "Use SpriteAnimator(sprite, atlasKey, animations, stateFolder) and animator.setClip(clipName, direction, stateFolder) for resolved clips."
+  ],
+  "states": [
+    {
+      "id": "8fa84b38-ab45-43e5-aed0-c004f26351fb",
+      "name": "Idle",
+      "folder": "idle",
+      "directions": [
+        "south",
+        "east",
+        "north",
+        "west",
+        "south-east",
+        "north-east",
+        "north-west",
+        "south-west"
+      ],
+      "rotation_path_pattern": "idle/rotations/{direction}.png",
+      "idle_atlas_frame_pattern": "idle/rotations/{direction}",
+      "animations": [
+        {
+          "name": "walk",
+          "id": "a12ed8f0-d431-438b-9ea7-4300452ed8ed",
+          "source_name": "v3:walking",
+          "display_name": "Walking",
+          "description": "walking",
+          "generation_model": "pixminimax_template",
+          "frame_count": 8,
+          "directions": [
+            "south",
+            "east",
+            "north",
+            "west",
+            "south-east",
+            "north-east",
+            "north-west",
+            "south-west"
+          ],
+          "loop": true,
+          "aliases": [
+            "walk"
+          ],
+          "path_pattern": "idle/animations/walk/{direction}/frame_{frame}.png",
+          "atlas_frame_pattern": "idle/animations/walk/{direction}/frame_{frame}"
+        }
+      ]
+    }
+  ]
+}

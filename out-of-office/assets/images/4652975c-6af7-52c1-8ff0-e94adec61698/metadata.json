@@ -1,0 +1,11 @@
+{
+  "id": "4652975c-6af7-52c1-8ff0-e94adec61698",
+  "name": "theme park snack stand kiosk with striped awning, menu sign,",
+  "prompt": "theme park snack stand kiosk with striped awning, menu sign, food counter, RPG building",
+  "width": 96,
+  "height": 96,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

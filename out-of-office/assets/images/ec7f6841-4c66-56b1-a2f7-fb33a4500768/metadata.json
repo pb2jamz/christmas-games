@@ -1,0 +1,11 @@
+{
+  "id": "ec7f6841-4c66-56b1-a2f7-fb33a4500768",
+  "name": "giant silly monster made of emails, alarm clocks, bills, sti",
+  "prompt": "giant silly monster made of emails, alarm clocks, bills, sticky notes and phone notifications fused together, angry office goo boss, cartoon, front view",
+  "width": 128,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

@@ -1,0 +1,502 @@
+{
+	"textures": [
+		{
+			"image": "map-objects-c5c1b076-ec0f-4e79-a219-70f8a357b510.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 166,
+				"h": 250
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "c1b62798-590a-45ae-a418-17628c481e2f",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 141
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 141
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 84,
+						"h": 141
+					}
+				},
+				{
+					"filename": "24bff123-c2f9-436b-afc2-9575882d67ff",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "121d007e-3efa-439d-bead-47e41a6c8977",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "dfc6367e-6a33-488c-b6c3-b1b7720a9ea9",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 54,
+						"h": 54
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 54,
+						"h": 54
+					},
+					"frame": {
+						"x": 87,
+						"y": 83,
+						"w": 54,
+						"h": 54
+					}
+				},
+				{
+					"filename": "ab24b771-acce-4abc-91d5-32284290b595",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 26,
+						"h": 54
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 26,
+						"h": 54
+					},
+					"frame": {
+						"x": 109,
+						"y": 1,
+						"w": 26,
+						"h": 54
+					}
+				},
+				{
+					"filename": "73b19596-0d40-4077-a654-e0e46484dcce",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 18,
+						"h": 18
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 18,
+						"h": 18
+					},
+					"frame": {
+						"x": 109,
+						"y": 57,
+						"w": 18,
+						"h": 18
+					}
+				},
+				{
+					"filename": "e3eb7a8c-8d93-40ab-a14b-47844baed0d5",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 28,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 28,
+						"h": 53
+					},
+					"frame": {
+						"x": 137,
+						"y": 1,
+						"w": 28,
+						"h": 53
+					}
+				},
+				{
+					"filename": "52990cff-b89e-4e6e-b6fc-a03247c2635f",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "7bc968e1-5108-41ae-a357-d25b306bde06",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "a6b9b84b-4f25-4c3d-9400-2641969d27eb",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "c1624d89-ed0e-4f94-bf64-128105f76588",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "e254d1bc-8b48-46b0-b157-aa1ce27c2522",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "f8fd25de-7024-4d7c-add3-d2fb086dddb8",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 20,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 20,
+						"h": 80
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 20,
+						"h": 80
+					}
+				},
+				{
+					"filename": "2f995c32-c363-4fdc-9b7b-100bd46d6f01",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "4904c2ee-4dba-4960-b94e-92313a91e799",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "581029ab-4d47-454a-b931-371ff3689335",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "5a5b3cc5-fa1c-4765-9dbb-c5425d77ad77",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "a3bd2104-4c79-4baf-947e-46e809cbaeb9",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "a85663eb-4812-495a-9163-de57d65eb8ff",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "b411c5c2-c3ac-45e4-9374-7f5e2c6d4a14",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "bf741e47-55bc-4d54-a464-809a6e605f0f",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "c228f16e-75e8-4e4c-869c-656521aa36be",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				},
+				{
+					"filename": "f680ee17-c74c-4c3f-b42e-c21abc0dd2ff",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 95,
+						"h": 105
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 95,
+						"h": 105
+					},
+					"frame": {
+						"x": 1,
+						"y": 144,
+						"w": 95,
+						"h": 105
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.5"
+	}
+}

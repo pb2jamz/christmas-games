@@ -1,0 +1,11 @@
+{
+  "id": "b33ad009-a4fb-57be-a5a2-bca81e8b46f1",
+  "name": "glass jewelry display case with sparkling rubies, emeralds,",
+  "prompt": "glass jewelry display case with sparkling rubies, emeralds, sapphires and diamond necklaces, gold trim, RPG prop",
+  "width": 64,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

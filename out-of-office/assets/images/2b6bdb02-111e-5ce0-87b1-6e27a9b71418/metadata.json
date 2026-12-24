@@ -1,0 +1,11 @@
+{
+  "id": "2b6bdb02-111e-5ce0-87b1-6e27a9b71418",
+  "name": "rogue movie director boss monster: walking film projector bo",
+  "prompt": "rogue movie director boss monster: walking film projector body with clapperboard head, beret, megaphone arm, cartoon villain, front view",
+  "width": 112,
+  "height": 112,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

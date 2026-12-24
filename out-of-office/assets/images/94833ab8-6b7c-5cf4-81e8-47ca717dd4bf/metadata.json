@@ -1,0 +1,11 @@
+{
+  "id": "94833ab8-6b7c-5cf4-81e8-47ca717dd4bf",
+  "name": "enchanted dark ride entrance building, cute purple and midni",
+  "prompt": "enchanted dark ride entrance building, cute purple and midnight blue tent pavilion with crescent moon and stars, glowing archway door, theme park attraction, RPG building",
+  "width": 128,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

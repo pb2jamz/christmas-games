@@ -1,0 +1,11 @@
+{
+  "id": "494f980a-db82-5754-9112-73421825619e",
+  "name": "friendly wooden pirate ship play structure in a lagoon with",
+  "prompt": "friendly wooden pirate ship play structure in a lagoon with sails and water cannons, water park, RPG building",
+  "width": 160,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

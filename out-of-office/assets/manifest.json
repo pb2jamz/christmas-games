@@ -1,0 +1,68 @@
+{
+  "audio": {},
+  "characters": {
+    "Middle-aged woman with brown bob-length hair, dark-framed glasses, teal short-sleeved shirt, dark shorts, walking sneakers, and crossbody bag. Natural adult proportions. Preserve the exact appearance, outfit, colors, and personality of the uploaded reference. Detailed modern top-down RPG pixel art matching PB's existing game sprite.": "assets/characters/edac1711-ecb8-475b-a1a1-e69fe8a79fdd/",
+    "Middle-aged man with brown hair and subtle gray at the temples, full beard with a little gray, friendly dependable expression, natural sturdy adult build, blue floral Hawaiian shirt, light undershirt, khaki shorts, sandals, dark backpack, wristwatch, and sunglasses resting on top of his head. Preserve the exact appearance, outfit, colors, and personality of the uploaded reference. Detailed modern top-down RPG pixel art matching the approved PB sprite. Natural adult proportions, not skinny, not chibi, not anime, clean readable silhouette, soft shading with crisp pixel edges.": "assets/characters/d6580da0-9cc8-4746-b1e5-e581d81f7974/",
+    "Create Nik, a middle-aged blonde woman for Out of Office, a colorful modern pixel-art adventure RPG.\n\nAPPEARANCE:\n- Blonde shoulder-length hair with natural volume\n- Friendly, confident, expressive face\n- Natural middle-aged adult proportions\n- Average adult build, not overly thin or muscular\n- Casual, comfortable vacation clothing\n- Coral or muted blue short-sleeved shirt\n- Navy casual shorts\n- Comfortable walking sneakers\n- Practical vacation accessories\n\nPERSONALITY:\n- Adventurous, confident, quick-thinking\n- The agile sword-fighting leader of three siblings\n- Playful sense of humor\n- Expressive reactions to her siblings' ridiculous adventures\n\nART STYLE:\n- Match the provided PB and Kat PixelLab sprites\n- Modern detailed pixel-art RPG\n- Low top-down perspective\n- Consistent pixel density, outlines and shading\n- Clear silhouette and readable facial features\n- Natural adult proportions, not chibi\n\nTECHNICAL:\n- 64x64 pixel sprite\n- Transparent background\n- Full-body character\n- Eight directional views\n- Suitable for walking and idle animations\n- Vacation outfit only, no sword or armor yet\n\nPreserve her appearance consistently across every direction. Do not make her brunette. Do not make her look like a teenager.": "assets/characters/8fa84b38-ab45-43e5-aed0-c004f26351fb/",
+    "Mystery Dad": "assets/characters/a35c89d2-3964-4dfc-b470-fe9c0bfe6748/",
+    "Mystery Kid Leo": "assets/characters/8a356832-8f73-4f1f-941b-dbd2672a5464/",
+    "Mystery Kid Mia": "assets/characters/7b1f1079-4132-4276-94f7-1e6ade571924/",
+    "Resort Staff": "assets/characters/1374cf49-b6be-4386-b468-b97807f6fdb1/",
+    "Phone Zombie": "assets/characters/960f59ec-0223-4f47-bab3-e99d3d493d99/",
+    "Inbox Goblin": "assets/characters/68e76e1d-40c6-4cc5-bedd-aeab1d769bdd/",
+    "Deadline Demon": "assets/characters/7f94c8e5-7894-463c-8c9a-3a0c1725a785/",
+    "Alarm Clock Gremlin": "assets/characters/3a47594f-61a2-40c4-a363-f88121755c37/",
+    "Budget Beast": "assets/characters/f2d9117f-1921-4382-b2fc-583bb9c939d6/",
+    "Calendar Specter": "assets/characters/93d11f1d-535c-439b-9cbf-eb926a027b10/"
+  },
+  "images": {
+    "retro arcade cabinet machine with glowing screen and joystic": "assets/images/5c4f8bc3-2783-55f9-90d9-dbed94b301f3/",
+    "white poolside lounge chair sunbed with teal towel, RPG prop": "assets/images/3118a3a9-6711-5a38-a08b-ece99df6d5c4/",
+    "enchanted dark ride entrance building, cute purple and midni": "assets/images/94833ab8-6b7c-5cf4-81e8-47ca717dd4bf/",
+    "wildroot guardian boss: gentle giant moss and tree-root fore": "assets/images/6e404f8b-7d12-5c16-bdd5-b74d792a8626/",
+    "friendly tidal guardian boss: big cute turquoise water eleme": "assets/images/f37f2e0e-6e0b-5c68-bb6b-5645efcc0ab2/",
+    "rogue movie director boss monster: walking film projector bo": "assets/images/2b6bdb02-111e-5ce0-87b1-6e27a9b71418/",
+    "cute invented jungle creature: small round fluffy orange and": "assets/images/3cb548d2-0b36-59ff-87bc-c43a6127086f/",
+    "green safari jeep truck with striped canopy, open sides, ani": "assets/images/0f59b7ee-a81e-5791-897a-281c94e52236/",
+    "ancient mossy stone jungle temple ruins entrance with vines": "assets/images/bdfddb2c-6d19-566e-b706-323fd3fa112c/",
+    "futuristic sci-fi space ride building with neon lights and r": "assets/images/38976aa1-e672-5862-a638-5fe87cdd1cab/",
+    "clockwork parade master boss: brass wind-up toy marching ban": "assets/images/9c0b1198-7a81-5dea-aaa3-4847cc0f83c2/",
+    "friendly wooden pirate ship play structure in a lagoon with": "assets/images/494f980a-db82-5754-9112-73421825619e/",
+    "old western saloon movie set facade, wooden false front buil": "assets/images/1e8797aa-77f8-578a-8473-c0075290b94e/",
+    "blue and yellow twisting water slide tower with splash pool,": "assets/images/9de44bda-6ba4-5d0c-9499-4a0f1a8a27a2/",
+    "giant silly monster made of emails, alarm clocks, bills, sti": "assets/images/ec7f6841-4c66-56b1-a2f7-fb33a4500768/",
+    "movie studio soundstage building with big film reel sign and": "assets/images/6fcb7d62-7a3d-53c4-be3e-3f76cc890f5d/",
+    "theme park snack stand kiosk with striped awning, menu sign,": "assets/images/4652975c-6af7-52c1-8ff0-e94adec61698/",
+    "small wooden roller coaster track loop with colorful red car": "assets/images/b23c711e-c933-53e1-8107-193b483066a3/",
+    "magical carousel merry-go-round with striped canopy roof and": "assets/images/8c250714-d093-5ceb-b47a-7c86c4913c14/",
+    "fairytale pastel castle with pink and lavender spires and go": "assets/images/d8318564-da1e-5034-ae2f-6bc6d6afc2f4/",
+    "glass jewelry display case with sparkling rubies, emeralds,": "assets/images/b33ad009-a4fb-57be-a5a2-bca81e8b46f1/",
+    "paper food tray of totchos: tater tots covered in melted nac": "assets/images/59e89eb5-55cd-5c27-bd45-27f21b85f810/",
+    "white and teal resort shuttle bus, side view facing right, c": "assets/images/a3d348d2-01a3-5434-ad67-5ef253973c17/",
+    "round stone lobby water fountain with blue water spraying, c": "assets/images/29a0ee77-9ac5-5a91-80ae-3ef6700cd718/",
+    "single hotel bed with white pillow and teal blanket, wooden": "assets/images/945ccc2f-f4bd-5584-aaf6-546915385898/",
+    "breakfast buffet table with trays of pancakes, eggs, fruit,": "assets/images/00d820e8-b770-53b1-bc8f-44c83ac69ff0/",
+    "hotel lobby reception front desk counter, walnut wood and cr": "assets/images/3dd5327c-1ca1-5f84-a412-4272b5a88995/",
+    "teal cushioned lobby sofa couch facing the viewer, RPG furni": "assets/images/f72e88f2-01c7-54b3-afef-81f2362cbb74/",
+    "tropical potted palm plant in a cream ceramic pot, RPG prop": "assets/images/ff92e629-710f-5056-86e5-9bbe3cf562f8/"
+  },
+  "maps": {
+    "Island Map": "assets/maps/c5c1b076-ec0f-4e79-a219-70f8a357b510/"
+  },
+  "objects": {
+    "base": "assets/objects/2abe75ee-44ff-4d05-955c-1f4bb8607a7a/",
+    "base#73b19596": "assets/objects/73b19596-0d40-4077-a654-e0e46484dcce/",
+    "base#ab24b771": "assets/objects/ab24b771-acce-4abc-91d5-32284290b595/",
+    "base#c1b62798": "assets/objects/c1b62798-590a-45ae-a418-17628c481e2f/",
+    "base#c228f16e": "assets/objects/c228f16e-75e8-4e4c-869c-656521aa36be/",
+    "base#dfc6367e": "assets/objects/dfc6367e-6a33-488c-b6c3-b1b7720a9ea9/",
+    "base#e3eb7a8c": "assets/objects/e3eb7a8c-8d93-40ab-a14b-47844baed0d5/",
+    "base#f8fd25de": "assets/objects/f8fd25de-7024-4d7c-add3-d2fb086dddb8/"
+  },
+  "tilesets": {
+    "water \u2197 wood": "assets/tilesets/476c1d39-560a-491a-883f-01a4a9670c43/",
+    "water \u2197 grass": "assets/tilesets/b21884d6-eec2-45a7-9b0e-4c1d69487f60/"
+  },
+  "ui": {},
+  "rooms": {}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "f37f2e0e-6e0b-5c68-bb6b-5645efcc0ab2",
+  "name": "friendly tidal guardian boss: big cute turquoise water eleme",
+  "prompt": "friendly tidal guardian boss: big cute turquoise water elemental made of waves with a shell crown and pool noodle arms, cartoon, front view",
+  "width": 112,
+  "height": 112,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

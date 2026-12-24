@@ -1,0 +1,11 @@
+{
+  "id": "d8318564-da1e-5034-ae2f-6bc6d6afc2f4",
+  "name": "fairytale pastel castle with pink and lavender spires and go",
+  "prompt": "fairytale pastel castle with pink and lavender spires and gold flags, theme park centerpiece, RPG building",
+  "width": 160,
+  "height": 160,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

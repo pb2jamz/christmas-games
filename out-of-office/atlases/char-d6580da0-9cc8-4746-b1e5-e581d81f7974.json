@@ -1,0 +1,1531 @@
+{
+	"textures": [
+		{
+			"image": "char-d6580da0-9cc8-4746-b1e5-e581d81f7974.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1862,
+				"h": 2032
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "idle/animations/walk/south-east/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 87,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 173,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 259,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 345,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 431,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 517,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-east/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 603,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 689,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 775,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 861,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 947,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 1033,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 1119,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 1205,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south-west/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 84,
+						"h": 84
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 84,
+						"h": 84
+					},
+					"frame": {
+						"x": 1,
+						"y": 1291,
+						"w": 84,
+						"h": 84
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1377,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1459,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1541,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1623,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1705,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1787,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1869,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/east/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 1,
+						"y": 1951,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1377,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1459,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1541,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1623,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1705,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1787,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1869,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/west/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 80,
+						"h": 80
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 80,
+						"h": 80
+					},
+					"frame": {
+						"x": 83,
+						"y": 1951,
+						"w": 80,
+						"h": 80
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 79,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 157,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 235,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 313,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 391,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 469,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-east/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 547,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 625,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 703,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 781,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 859,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 937,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 1015,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 1093,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north-west/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 1171,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 87,
+						"y": 1249,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 165,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 243,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 321,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 399,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 477,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 555,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/north/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 633,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_000",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 711,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_001",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 789,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_002",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 867,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_003",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 945,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_004",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 1023,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_005",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 1101,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_006",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 1179,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/animations/walk/south/frame_007",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 76,
+						"h": 76
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 76,
+						"h": 76
+					},
+					"frame": {
+						"x": 1257,
+						"y": 1,
+						"w": 76,
+						"h": 76
+					}
+				},
+				{
+					"filename": "idle/rotations/east",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1335,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/north-east",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1401,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/north-west",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1467,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/north",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1533,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/south-east",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1599,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/south-west",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1665,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/south",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1731,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				},
+				{
+					"filename": "idle/rotations/west",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 64,
+						"h": 64
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 64,
+						"h": 64
+					},
+					"frame": {
+						"x": 1797,
+						"y": 1,
+						"w": 64,
+						"h": 64
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://github.com/odrick/free-tex-packer-core",
+		"version": "0.3.5"
+	}
+}

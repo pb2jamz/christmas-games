@@ -1,0 +1,11 @@
+{
+  "id": "b23c711e-c933-53e1-8107-193b483066a3",
+  "name": "small wooden roller coaster track loop with colorful red car",
+  "prompt": "small wooden roller coaster track loop with colorful red cart, theme park ride, RPG building",
+  "width": 160,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1e8797aa-77f8-578a-8473-c0075290b94e",
+  "name": "old western saloon movie set facade, wooden false front buil",
+  "prompt": "old western saloon movie set facade, wooden false front building with swinging doors, RPG building",
+  "width": 128,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

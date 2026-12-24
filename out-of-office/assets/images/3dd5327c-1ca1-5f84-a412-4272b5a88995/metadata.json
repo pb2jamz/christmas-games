@@ -1,0 +1,11 @@
+{
+  "id": "3dd5327c-1ca1-5f84-a412-4272b5a88995",
+  "name": "hotel lobby reception front desk counter, walnut wood and cr",
+  "prompt": "hotel lobby reception front desk counter, walnut wood and cream marble top, teal trim, small bell, top-down RPG prop",
+  "width": 128,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

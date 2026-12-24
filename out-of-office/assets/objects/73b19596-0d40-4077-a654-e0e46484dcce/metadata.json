@@ -1,0 +1,15 @@
+{
+  "group_id": "cd2df89a-cb9d-4d38-b09c-8727c9888867",
+  "states": [
+    {
+      "id": "73b19596-0d40-4077-a654-e0e46484dcce",
+      "name": "base",
+      "folder": "base",
+      "directions": [
+        "unknown"
+      ],
+      "animations": {}
+    }
+  ],
+  "export_version": "3.0"
+}

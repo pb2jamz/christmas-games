@@ -1,0 +1,11 @@
+{
+  "id": "a3d348d2-01a3-5434-ad67-5ef253973c17",
+  "name": "white and teal resort shuttle bus, side view facing right, c",
+  "prompt": "white and teal resort shuttle bus, side view facing right, cheerful tropical decals, pixel art vehicle",
+  "width": 128,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

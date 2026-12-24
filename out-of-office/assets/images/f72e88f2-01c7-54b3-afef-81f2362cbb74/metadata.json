@@ -1,0 +1,11 @@
+{
+  "id": "f72e88f2-01c7-54b3-afef-81f2362cbb74",
+  "name": "teal cushioned lobby sofa couch facing the viewer, RPG furni",
+  "prompt": "teal cushioned lobby sofa couch facing the viewer, RPG furniture prop",
+  "width": 80,
+  "height": 48,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3118a3a9-6711-5a38-a08b-ece99df6d5c4",
+  "name": "white poolside lounge chair sunbed with teal towel, RPG prop",
+  "prompt": "white poolside lounge chair sunbed with teal towel, RPG prop",
+  "width": 32,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

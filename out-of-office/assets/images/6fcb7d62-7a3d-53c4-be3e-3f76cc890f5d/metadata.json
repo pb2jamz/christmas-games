@@ -1,0 +1,11 @@
+{
+  "id": "6fcb7d62-7a3d-53c4-be3e-3f76cc890f5d",
+  "name": "movie studio soundstage building with big film reel sign and",
+  "prompt": "movie studio soundstage building with big film reel sign and spotlight, hollywood backlot, RPG building",
+  "width": 160,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

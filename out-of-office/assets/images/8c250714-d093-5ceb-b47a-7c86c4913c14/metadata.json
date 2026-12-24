@@ -1,0 +1,11 @@
+{
+  "id": "8c250714-d093-5ceb-b47a-7c86c4913c14",
+  "name": "magical carousel merry-go-round with striped canopy roof and",
+  "prompt": "magical carousel merry-go-round with striped canopy roof and painted horses, theme park ride, RPG building",
+  "width": 128,
+  "height": 128,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6e404f8b-7d12-5c16-bdd5-b74d792a8626",
+  "name": "wildroot guardian boss: gentle giant moss and tree-root fore",
+  "prompt": "wildroot guardian boss: gentle giant moss and tree-root forest spirit stag with glowing flowers in its antlers, cartoon, front view",
+  "width": 112,
+  "height": 112,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}

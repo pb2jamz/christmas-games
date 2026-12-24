@@ -1,0 +1,11 @@
+{
+  "id": "5c4f8bc3-2783-55f9-90d9-dbed94b301f3",
+  "name": "retro arcade cabinet machine with glowing screen and joystic",
+  "prompt": "retro arcade cabinet machine with glowing screen and joystick, neon trim, RPG prop front view",
+  "width": 48,
+  "height": 64,
+  "model": "pixflux",
+  "no_background": true,
+  "image": "image.png",
+  "spritesheet": null
+}
