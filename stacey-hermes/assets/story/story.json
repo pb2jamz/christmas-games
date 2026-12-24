@@ -1,0 +1,103 @@
+{
+  "boss_buzz": {
+    "file": "story/boss_buzz.png",
+    "frames": 5,
+    "frameWidth": 190,
+    "frameHeight": 154
+  },
+  "boss_peck": {
+    "file": "story/boss_peck.png",
+    "frames": 5,
+    "frameWidth": 190,
+    "frameHeight": 154
+  },
+  "boss_pete": {
+    "file": "story/boss_pete.png",
+    "frames": 5,
+    "frameWidth": 190,
+    "frameHeight": 154
+  },
+  "boss_slurp": {
+    "file": "story/boss_slurp.png",
+    "frames": 5,
+    "frameWidth": 190,
+    "frameHeight": 154
+  },
+  "boss_credit": {
+    "file": "story/boss_credit.png",
+    "frames": 5,
+    "frameWidth": 190,
+    "frameHeight": 154
+  },
+  "pb_walk": {
+    "file": "story/pb_walk.png",
+    "frames": 4,
+    "frameWidth": 192,
+    "frameHeight": 240
+  },
+  "maiden_walk": {
+    "file": "story/maiden_walk.png",
+    "frames": 5,
+    "frameWidth": 192,
+    "frameHeight": 240
+  },
+  "title": {
+    "file": "story/title.jpg",
+    "w": 960,
+    "h": 540
+  },
+  "castle": {
+    "file": "story/castle.jpg",
+    "w": 960,
+    "h": 540
+  },
+  "ride_stacey": {
+    "file": "story/ride_stacey.png",
+    "frames": 5,
+    "frameWidth": 202,
+    "frameHeight": 186
+  },
+  "ride_hermes": {
+    "file": "story/ride_hermes.png",
+    "frames": 5,
+    "frameWidth": 202,
+    "frameHeight": 186
+  },
+  "boss_witch": {
+    "file": "story/boss_witch.png",
+    "frames": 5,
+    "frameWidth": 218,
+    "frameHeight": 188
+  },
+  "rogie": {
+    "file": "story/rogie.png",
+    "frames": 5,
+    "frameWidth": 162,
+    "frameHeight": 176
+  },
+  "wave": {
+    "file": "story/wave.png",
+    "w": 40,
+    "h": 39
+  },
+  "acorn": {
+    "file": "story/acorn.png",
+    "w": 25,
+    "h": 29
+  },
+  "orb": {
+    "file": "story/orb.png",
+    "w": 46,
+    "h": 37
+  },
+  "moon": {
+    "file": "story/moon.png",
+    "w": 64,
+    "h": 64
+  },
+  "castleledge": {
+    "file": "story/castleledge.png",
+    "w": 192,
+    "h": 48
+  }
+}

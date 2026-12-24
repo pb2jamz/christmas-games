@@ -1,0 +1,357 @@
+{
+  "generated_from": "Stacey & Hermes 1.0",
+  "render_targets_px": {
+    "Stacey_height": 112,
+    "Hermes_height": 58,
+    "Bo_height": 122
+  },
+  "characters": {
+    "Stacey": {
+      "scale_from_source": 0.5989,
+      "anims": {
+        "idle": {
+          "file": "characters/stacey/stacey_idle.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 5,
+          "repeat": -1,
+          "status": "DRAFT",
+          "source": "ART/CHARACTERS/STACEY/stacey_idle_sheet.png"
+        },
+        "walk": {
+          "file": "characters/stacey/stacey_walk.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 8,
+          "repeat": -1,
+          "status": "DRAFT",
+          "source": "ART/CHARACTERS/STACEY/stacey_walk_sheet.png"
+        },
+        "run": {
+          "file": "characters/stacey/stacey_run.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 11,
+          "repeat": -1,
+          "status": "DRAFT",
+          "source": "ART/CHARACTERS/STACEY/stacey_run_sheet.png"
+        },
+        "attack": {
+          "file": "characters/stacey/stacey_attack.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 11,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/CHARACTERS/STACEY/stacey_attack_sheet.png"
+        },
+        "jump": {
+          "file": "characters/stacey/jump.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 12,
+          "repeat": 0,
+          "status": "RELEASE",
+          "source": "art_release/jumps.png"
+        },
+        "fall": {
+          "file": "characters/stacey/fall.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 12,
+          "repeat": 0,
+          "status": "RELEASE",
+          "source": "art_release/jumps.png"
+        },
+        "hurt": {
+          "file": "characters/stacey/hurt.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 12,
+          "repeat": 0,
+          "status": "RELEASE",
+          "source": "art_release/jumps.png"
+        },
+        "victory": {
+          "file": "characters/stacey/victory.png",
+          "frames": 4,
+          "frameWidth": 230,
+          "frameHeight": 192,
+          "fps": 12,
+          "repeat": -1,
+          "status": "RELEASE",
+          "source": "art_release/jumps.png"
+        }
+      },
+      "foot_y": 187
+    },
+    "Hermes": {
+      "scale_from_source": 0.725,
+      "foot_y": 108,
+      "anims": {
+        "idle": {
+          "file": "characters/hermes/hermes_idle_sheet.png",
+          "frames": 8,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 5,
+          "repeat": -1,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 1",
+          "manifest_frames": 8
+        },
+        "run": {
+          "file": "characters/hermes/hermes_run_sheet.png",
+          "frames": 8,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 14,
+          "repeat": -1,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 2",
+          "manifest_frames": 8
+        },
+        "jump": {
+          "file": "characters/hermes/hermes_jump_sheet.png",
+          "frames": 7,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 8,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 3",
+          "manifest_frames": 7
+        },
+        "pounce": {
+          "file": "characters/hermes/hermes_pounce_sheet.png",
+          "frames": 6,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 12,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 4",
+          "manifest_label": "attack (6 frames) - the drawings are a pounce/leap"
+        },
+        "bite": {
+          "file": "characters/hermes/hermes_bite_sheet.png",
+          "frames": 7,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 12,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 5",
+          "manifest_label": "dash (7 frames) - the drawings are a claw-swipe bite with arc marks"
+        },
+        "dash": {
+          "file": "characters/hermes/hermes_dash_sheet.png",
+          "frames": 8,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 15,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 6",
+          "manifest_frames": 7,
+          "manifest_label": "not in manifest - 8 frames with dust clouds and speed lines"
+        },
+        "hurt": {
+          "file": "characters/hermes/hermes_hurt_sheet.png",
+          "frames": 8,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 8,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 7",
+          "manifest_frames": 8
+        },
+        "victory": {
+          "file": "characters/hermes/hermes_victory_sheet.png",
+          "frames": 8,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 7,
+          "repeat": 0,
+          "status": "DRAFT",
+          "source": "ART/REFERENCE/hermes_original_sheet.png row 8",
+          "manifest_frames": 8
+        },
+        "walk": {
+          "file": "characters/hermes/walk.png",
+          "frames": 4,
+          "frameWidth": 160,
+          "frameHeight": 112,
+          "fps": 12,
+          "repeat": -1,
+          "status": "RELEASE",
+          "source": "art_release/jumps.png"
+        }
+      }
+    },
+    "Bo": {
+      "scale_from_source": 0.8026,
+      "foot_y": 148,
+      "anims": {
+        "idle": {
+          "file": "characters/bo/bo_idle_sheet.png",
+          "frames": 7,
+          "frameWidth": 160,
+          "frameHeight": 152,
+          "fps": 8,
+          "repeat": -1,
+          "status": "NEEDS REVIEW",
+          "source": "ART/CHARACTERS/BO/bo_reference_cleaned.png"
+        },
+        "run": {
+          "file": "characters/bo/bo_run_sheet.png",
+          "frames": 8,
+          "frameWidth": 160,
+          "frameHeight": 152,
+          "fps": 12,
+          "repeat": -1,
+          "status": "NEEDS REVIEW",
+          "source": "ART/CHARACTERS/BO/bo_reference_cleaned.png"
+        }
+      },
+      "note": "Shown in the test scene for scale only. No rider frames exist."
+    }
+  },
+  "enemies": {
+    "mosquito": {
+      "file": "enemies/enemy_mosquito_sheet.png",
+      "frames": 4,
+      "frameWidth": 144,
+      "frameHeight": 80,
+      "scale_from_source": 0.42,
+      "status": "DRAFT",
+      "source": "ART/ENEMIES/enemies_reference_cleaned.png row 1",
+      "dropped_source_indices": []
+    },
+    "parrot": {
+      "file": "enemies/enemy_parrot_sheet.png",
+      "frames": 4,
+      "frameWidth": 152,
+      "frameHeight": 88,
+      "scale_from_source": 0.42,
+      "status": "DRAFT",
+      "source": "ART/ENEMIES/enemies_reference_cleaned.png row 2",
+      "dropped_source_indices": []
+    },
+    "leech": {
+      "file": "enemies/enemy_leech_sheet.png",
+      "frames": 3,
+      "frameWidth": 128,
+      "frameHeight": 88,
+      "scale_from_source": 0.42,
+      "status": "DRAFT",
+      "source": "ART/ENEMIES/enemies_reference_cleaned.png row 3",
+      "dropped_source_indices": [
+        3
+      ]
+    },
+    "gnat": {
+      "file": "enemies/enemy_gnat_sheet.png",
+      "frames": 4,
+      "frameWidth": 96,
+      "frameHeight": 48,
+      "scale_from_source": 0.34,
+      "status": "DRAFT",
+      "source": "ART/ENEMIES/enemies_reference_cleaned.png row 4",
+      "dropped_source_indices": []
+    },
+    "woodpecker": {
+      "file": "enemies/enemy_woodpecker_sheet.png",
+      "frames": 4,
+      "frameWidth": 112,
+      "frameHeight": 104,
+      "scale_from_source": 0.5,
+      "status": "DRAFT",
+      "source": "ART/ENEMIES/enemies_reference_cleaned.png row 5",
+      "dropped_source_indices": []
+    },
+    "seagull": {
+      "file": "enemies/enemy_seagull_sheet.png",
+      "frames": 4,
+      "frameWidth": 144,
+      "frameHeight": 88,
+      "scale_from_source": 0.42,
+      "status": "DRAFT",
+      "source": "ART/ENEMIES/enemies_reference_cleaned.png row 6",
+      "dropped_source_indices": []
+    }
+  },
+  "npcs": {
+    "Ry": {
+      "scale_from_source": 0.9,
+      "foot_y": 210,
+      "anims": {
+        "idle": {
+          "file": "npcs/ry/ry_idle_sheet.png",
+          "frames": 5,
+          "frameWidth": 168,
+          "frameHeight": 212,
+          "fps": 5,
+          "repeat": -1,
+          "status": "NEEDS REVIEW",
+          "source": "ART/HELPERS/ry_reference_cleaned.png"
+        },
+        "walk": {
+          "file": "npcs/ry/ry_walk_sheet.png",
+          "frames": 8,
+          "frameWidth": 168,
+          "frameHeight": 212,
+          "fps": 8,
+          "repeat": -1,
+          "status": "NEEDS REVIEW",
+          "source": "ART/HELPERS/ry_reference_cleaned.png"
+        },
+        "point": {
+          "file": "npcs/ry/ry_point_sheet.png",
+          "frames": 6,
+          "frameWidth": 168,
+          "frameHeight": 212,
+          "fps": 8,
+          "repeat": 0,
+          "status": "NEEDS REVIEW",
+          "source": "ART/HELPERS/ry_reference_cleaned.png"
+        },
+        "cheer": {
+          "file": "npcs/ry/ry_cheer_sheet.png",
+          "frames": 6,
+          "frameWidth": 168,
+          "frameHeight": 212,
+          "fps": 8,
+          "repeat": 0,
+          "status": "NEEDS REVIEW",
+          "source": "ART/HELPERS/ry_reference_cleaned.png"
+        },
+        "read": {
+          "file": "npcs/ry/ry_read_sheet.png",
+          "frames": 6,
+          "frameWidth": 168,
+          "frameHeight": 212,
+          "fps": 5,
+          "repeat": -1,
+          "status": "NEEDS REVIEW",
+          "source": "ART/HELPERS/ry_reference_cleaned.png"
+        }
+      }
+    }
+  },
+  "placeholders": [],
+  "notes": [
+    "Leech source pose 4 (latched to a human leg) is excluded from the runtime sheet.",
+    "Woodpecker frames include the tree; usable only as a stationary tree hazard.",
+    "Scenery, props, pickups, HUD icons and maps come from public/assets/board (tools/slice_boards.py).",
+    "Individual runtime frames for review are in art_frames/ (not shipped)."
+  ]
+}

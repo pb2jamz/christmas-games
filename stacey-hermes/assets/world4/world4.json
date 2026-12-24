@@ -1,0 +1,108 @@
+{
+  "source": "art_library/4_spooky_seaside_carnival + docs/reference/backgrounds/04_Spooky_Seaside_Carnival.png",
+  "files": {
+    "bg": {
+      "file": "world4/bg.jpg",
+      "w": 3240,
+      "h": 540,
+      "note": "background fit to 540 px + mirror for a seamless repeat"
+    },
+    "ground_top": {
+      "file": "world4/ground_top.png",
+      "w": 772,
+      "h": 88,
+      "seam_diff": 15.17,
+      "note": "repeating middle of the ground strip"
+    },
+    "ground_end_l": {
+      "file": "world4/ground_end_l.png",
+      "w": 18,
+      "h": 88,
+      "note": "left end of the strip"
+    },
+    "ground_end_r": {
+      "file": "world4/ground_end_r.png",
+      "w": 18,
+      "h": 88,
+      "note": "right end of the strip"
+    },
+    "brick_fill": {
+      "file": "world4/brick_fill.png",
+      "w": 829,
+      "h": 20,
+      "note": "solid fill; mirrored vertically so it tiles both ways"
+    },
+    "catwalk": {
+      "file": "world4/catwalk.png",
+      "w": 192,
+      "h": 74,
+      "note": "one-way platform image for 3 tiles; deck top measured"
+    },
+    "crate_wood": {
+      "file": "world4/crate_wood.png",
+      "w": 66,
+      "h": 64,
+      "note": "breakable crate (one cell)"
+    },
+    "crate_metal": {
+      "file": "world4/crate_metal.png",
+      "w": 51,
+      "h": 64,
+      "note": "solid step block (one cell)"
+    },
+    "lamp": {
+      "file": "world4/lamp.png",
+      "w": 61,
+      "h": 76
+    },
+    "ticket_booth": {
+      "file": "world4/ticket_booth.png",
+      "w": 134,
+      "h": 150
+    },
+    "rope": {
+      "file": "world4/rope.png",
+      "w": 91,
+      "h": 50
+    },
+    "life_ring": {
+      "file": "world4/life_ring.png",
+      "w": 62,
+      "h": 60
+    },
+    "carousel_horse": {
+      "file": "world4/carousel_horse.png",
+      "w": 98,
+      "h": 110
+    },
+    "string_lights": {
+      "file": "world4/string_lights.png",
+      "w": 206,
+      "h": 60
+    },
+    "barrel": {
+      "file": "world4/barrel.png",
+      "w": 51,
+      "h": 64
+    },
+    "dumpster": {
+      "file": "world4/dumpster.png",
+      "w": 150,
+      "h": 107
+    },
+    "cracked": {
+      "file": "world4/cracked.png",
+      "w": 144,
+      "h": 43
+    }
+  },
+  "fill_tint": 9072776,
+  "ground_scale": 0.55,
+  "catwalk_deck_y": 1,
+  "pit": [
+    1194570,
+    332828
+  ],
+  "sky": "#2a2442",
+  "dumpster_lid_y": 0
+}

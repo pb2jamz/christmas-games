@@ -1,0 +1,38 @@
+[
+  {
+    "id": "mosquito",
+    "behavior": "hover_dive",
+    "counter": "jump or roll after windup",
+    "telegraph_ms": 550
+  },
+  {
+    "id": "parrot",
+    "behavior": "repeating_sound_wave",
+    "counter": "jump the echo, strike after cycle",
+    "telegraph_ms": 700
+  },
+  {
+    "id": "leech",
+    "behavior": "latch_slow",
+    "counter": "alternating left right or attack; never human-leg pose",
+    "telegraph_ms": 600
+  },
+  {
+    "id": "gnat",
+    "behavior": "minor_buzz_swarm",
+    "counter": "quick roll or jump",
+    "telegraph_ms": 450
+  },
+  {
+    "id": "woodpecker",
+    "behavior": "fixed_tree_tap",
+    "counter": "move with beat; source tree embedded",
+    "telegraph_ms": 650
+  },
+  {
+    "id": "seagull",
+    "behavior": "snack_steal_dive",
+    "counter": "dodge and retrieve dropped snacks",
+    "telegraph_ms": 650
+  }
+]

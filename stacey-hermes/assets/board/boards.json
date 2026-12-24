@@ -1,0 +1,357 @@
+{
+  "source": {
+    "world": "docs/reference/dumpster_district_concept_board.png",
+    "ui": "docs/reference/ui_ux_concept_board.png"
+  },
+  "files": {
+    "bg_alley": {
+      "file": "board/bg_alley.jpg",
+      "w": 3074,
+      "h": 540,
+      "note": "gameplay-scene panel, mirrored for seamless repeat"
+    },
+    "bg_sunset": {
+      "file": "board/bg_sunset.jpg",
+      "w": 2696,
+      "h": 540,
+      "note": "parallax panel, mirrored for seamless repeat"
+    },
+    "tex_cap": {
+      "file": "board/tex_cap.png",
+      "w": 819,
+      "h": 33,
+      "note": "stone cap from the long ledge strip"
+    },
+    "tex_foundation": {
+      "file": "board/tex_foundation.png",
+      "w": 819,
+      "h": 34,
+      "note": "dark brick under the ledge strip"
+    },
+    "tex_brick": {
+      "file": "board/tex_brick.png",
+      "w": 138,
+      "h": 132,
+      "note": "red brick body of the first wall tile"
+    },
+    "tex_platform": {
+      "file": "board/tex_platform.png",
+      "w": 306,
+      "h": 30,
+      "note": "stone top of the bracket platform"
+    },
+    "platform_bracket": {
+      "file": "board/platform_bracket.png",
+      "w": 122,
+      "h": 52
+    },
+    "dumpster_green": {
+      "file": "board/dumpster_green.png",
+      "w": 146,
+      "h": 104
+    },
+    "dumpster_blue": {
+      "file": "board/dumpster_blue.png",
+      "w": 110,
+      "h": 91
+    },
+    "trash_bag": {
+      "file": "board/trash_bag.png",
+      "w": 39,
+      "h": 40
+    },
+    "trash_can": {
+      "file": "board/trash_can.png",
+      "w": 60,
+      "h": 69
+    },
+    "crate_small": {
+      "file": "board/crate_small.png",
+      "w": 61,
+      "h": 64
+    },
+    "crate_tall": {
+      "file": "board/crate_tall.png",
+      "w": 72,
+      "h": 93
+    },
+    "box": {
+      "file": "board/box.png",
+      "w": 79,
+      "h": 65
+    },
+    "cone": {
+      "file": "board/cone.png",
+      "w": 45,
+      "h": 55
+    },
+    "barricade": {
+      "file": "board/barricade.png",
+      "w": 90,
+      "h": 86
+    },
+    "caution": {
+      "file": "board/caution.png",
+      "w": 80,
+      "h": 78
+    },
+    "lamp": {
+      "file": "board/lamp.png",
+      "w": 86,
+      "h": 36
+    },
+    "vent_cap": {
+      "file": "board/vent_cap.png",
+      "w": 52,
+      "h": 60
+    },
+    "pigeon": {
+      "file": "board/pigeon.png",
+      "w": 46,
+      "h": 43
+    },
+    "planter": {
+      "file": "board/planter.png",
+      "w": 116,
+      "h": 64
+    },
+    "fence": {
+      "file": "board/fence.png",
+      "w": 147,
+      "h": 102
+    },
+    "bunting": {
+      "file": "board/bunting.png",
+      "w": 246,
+      "h": 117
+    },
+    "graffiti": {
+      "file": "board/graffiti.png",
+      "w": 115,
+      "h": 74
+    },
+    "posters": {
+      "file": "board/posters.png",
+      "w": 81,
+      "h": 70
+    },
+    "ac_unit": {
+      "file": "board/ac_unit.png",
+      "w": 138,
+      "h": 100
+    },
+    "fan_box": {
+      "file": "board/fan_box.png",
+      "w": 80,
+      "h": 73
+    },
+    "ladder": {
+      "file": "board/ladder.png",
+      "w": 58,
+      "h": 267
+    },
+    "pipe": {
+      "file": "board/pipe.png",
+      "w": 84,
+      "h": 194
+    },
+    "door": {
+      "file": "board/door.png",
+      "w": 93,
+      "h": 195,
+      "note": "opaque: brick surround kept; place on a wall"
+    },
+    "pickup_chocolate": {
+      "file": "board/pickup_chocolate.png",
+      "w": 39,
+      "h": 40
+    },
+    "hud_chocolate": {
+      "file": "board/hud_chocolate.png",
+      "w": 30,
+      "h": 30
+    },
+    "pickup_donut": {
+      "file": "board/pickup_donut.png",
+      "w": 44,
+      "h": 36
+    },
+    "pickup_cupcake": {
+      "file": "board/pickup_cupcake.png",
+      "w": 34,
+      "h": 44
+    },
+    "pickup_heart": {
+      "file": "board/pickup_heart.png",
+      "w": 39,
+      "h": 36
+    },
+    "hud_heart": {
+      "file": "board/hud_heart.png",
+      "w": 33,
+      "h": 30
+    },
+    "pickup_page": {
+      "file": "board/pickup_page.png",
+      "w": 52,
+      "h": 58
+    },
+    "hud_page": {
+      "file": "board/hud_page.png",
+      "w": 27,
+      "h": 30
+    },
+    "pickup_key": {
+      "file": "board/pickup_key.png",
+      "w": 34,
+      "h": 40
+    },
+    "hud_key": {
+      "file": "board/hud_key.png",
+      "w": 26,
+      "h": 30
+    },
+    "pickup_checkpoint_flag": {
+      "file": "board/pickup_checkpoint_flag.png",
+      "w": 107,
+      "h": 124
+    },
+    "btn_primary": {
+      "file": "board/btn_primary.png",
+      "w": 181,
+      "h": 64,
+      "slice_lr": 49
+    },
+    "btn_secondary": {
+      "file": "board/btn_secondary.png",
+      "w": 181,
+      "h": 64,
+      "slice_lr": 49,
+      "note": "recoloured from the primary button"
+    },
+    "map_1_dumpster_district": {
+      "file": "board/map_1_dumpster_district.jpg",
+      "w": 960,
+      "h": 540,
+      "title": "Dumpster District"
+    },
+    "thumb_1_dumpster_district": {
+      "file": "board/thumb_1_dumpster_district.jpg",
+      "w": 232,
+      "h": 131
+    },
+    "map_2_sewer_kingdom": {
+      "file": "board/map_2_sewer_kingdom.jpg",
+      "w": 960,
+      "h": 540,
+      "title": "Sewer Kingdom"
+    },
+    "thumb_2_sewer_kingdom": {
+      "file": "board/thumb_2_sewer_kingdom.jpg",
+      "w": 232,
+      "h": 131
+    },
+    "map_3_rooftop_gardens": {
+      "file": "board/map_3_rooftop_gardens.jpg",
+      "w": 960,
+      "h": 540,
+      "title": "Rooftop Gardens"
+    },
+    "thumb_3_rooftop_gardens": {
+      "file": "board/thumb_3_rooftop_gardens.jpg",
+      "w": 232,
+      "h": 131
+    },
+    "map_4_spooky_seaside_carnival": {
+      "file": "board/map_4_spooky_seaside_carnival.jpg",
+      "w": 960,
+      "h": 540,
+      "title": "Spooky Seaside Carnival"
+    },
+    "thumb_4_spooky_seaside_carnival": {
+      "file": "board/thumb_4_spooky_seaside_carnival.jpg",
+      "w": 232,
+      "h": 131
+    },
+    "map_5_wildwood_preserve": {
+      "file": "board/map_5_wildwood_preserve.jpg",
+      "w": 960,
+      "h": 540,
+      "title": "Wildwood Preserve"
+    },
+    "thumb_5_wildwood_preserve": {
+      "file": "board/thumb_5_wildwood_preserve.jpg",
+      "w": 232,
+      "h": 131
+    }
+  },
+  "maps": [
+    {
+      "slug": "1_dumpster_district",
+      "title": "Dumpster District",
+      "subtitle": "Sunset Sewer Quest"
+    },
+    {
+      "slug": "2_sewer_kingdom",
+      "title": "Sewer Kingdom",
+      "subtitle": "Glowing Underground Adventure"
+    },
+    {
+      "slug": "3_rooftop_gardens",
+      "title": "Rooftop Gardens",
+      "subtitle": "at Sunset"
+    },
+    {
+      "slug": "4_spooky_seaside_carnival",
+      "title": "Spooky Seaside Carnival",
+      "subtitle": "Moonlit"
+    },
+    {
+      "slug": "5_wildwood_preserve",
+      "title": "Wildwood Preserve",
+      "subtitle": "Adventure"
+    }
+  ],
+  "dumpster_nodes": {
+    "den": [
+      86,
+      376
+    ],
+    "n1": [
+      268,
+      420
+    ],
+    "n2": [
+      308,
+      343
+    ],
+    "n3": [
+      482,
+      338
+    ],
+    "n4": [
+      614,
+      295
+    ],
+    "n5": [
+      748,
+      235
+    ],
+    "n6": [
+      750,
+      157
+    ],
+    "n7": [
+      860,
+      115
+    ],
+    "n8": [
+      720,
+      408
+    ],
+    "n9": [
+      884,
+      386
+    ]
+  }
+}

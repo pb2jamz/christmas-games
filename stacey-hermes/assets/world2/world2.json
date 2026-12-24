@@ -1,0 +1,107 @@
+{
+  "source": "art_library/2_sewer_kingdom + docs/reference/backgrounds/02_Sewer_Kingdom.png",
+  "files": {
+    "bg": {
+      "file": "world2/bg.jpg",
+      "w": 1918,
+      "h": 540,
+      "note": "background fit to 540 px + mirror for a seamless repeat"
+    },
+    "ground_top": {
+      "file": "world2/ground_top.png",
+      "w": 1108,
+      "h": 86,
+      "seam_diff": 4.65,
+      "note": "repeating middle of the ground strip"
+    },
+    "ground_end_l": {
+      "file": "world2/ground_end_l.png",
+      "w": 19,
+      "h": 86,
+      "note": "left end of the strip"
+    },
+    "ground_end_r": {
+      "file": "world2/ground_end_r.png",
+      "w": 19,
+      "h": 86,
+      "note": "right end of the strip"
+    },
+    "brick_fill": {
+      "file": "world2/brick_fill.png",
+      "w": 1221,
+      "h": 96,
+      "note": "solid fill; mirrored vertically so it tiles both ways"
+    },
+    "catwalk": {
+      "file": "world2/catwalk.png",
+      "w": 192,
+      "h": 82,
+      "note": "one-way platform image for 3 tiles; deck top measured"
+    },
+    "crate_wood": {
+      "file": "world2/crate_wood.png",
+      "w": 71,
+      "h": 64,
+      "note": "breakable crate (one cell)"
+    },
+    "crate_metal": {
+      "file": "world2/crate_metal.png",
+      "w": 64,
+      "h": 64
+    },
+    "lamp": {
+      "file": "world2/lamp.png",
+      "w": 58,
+      "h": 70
+    },
+    "moss": {
+      "file": "world2/moss.png",
+      "w": 110,
+      "h": 70
+    },
+    "waterfall": {
+      "file": "world2/waterfall.png",
+      "w": 93,
+      "h": 120
+    },
+    "grate_arch": {
+      "file": "world2/grate_arch.png",
+      "w": 159,
+      "h": 110
+    },
+    "pipe_elbow": {
+      "file": "world2/pipe_elbow.png",
+      "w": 84,
+      "h": 84
+    },
+    "valve_wheel": {
+      "file": "world2/valve_wheel.png",
+      "w": 61,
+      "h": 60
+    },
+    "pipe_outlet": {
+      "file": "world2/pipe_outlet.png",
+      "w": 96,
+      "h": 100
+    },
+    "dumpster": {
+      "file": "world2/dumpster.png",
+      "w": 150,
+      "h": 110
+    },
+    "cracked": {
+      "file": "world2/cracked.png",
+      "w": 144,
+      "h": 43
+    }
+  },
+  "fill_tint": 12167620,
+  "ground_scale": 0.782,
+  "catwalk_deck_y": 0,
+  "pit": [
+    867140,
+    400676
+  ],
+  "sky": "#1f2a3a",
+  "dumpster_lid_y": 0
+}

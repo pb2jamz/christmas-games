@@ -1,0 +1,108 @@
+{
+  "source": "art_library/3_rooftop_gardens + docs/reference/backgrounds/03_Rooftop_Gardens.png",
+  "files": {
+    "bg": {
+      "file": "world3/bg.jpg",
+      "w": 3240,
+      "h": 540,
+      "note": "background fit to 540 px + mirror for a seamless repeat"
+    },
+    "ground_top": {
+      "file": "world3/ground_top.png",
+      "w": 510,
+      "h": 88,
+      "seam_diff": 15.06,
+      "note": "repeating middle of the ground strip"
+    },
+    "ground_end_l": {
+      "file": "world3/ground_end_l.png",
+      "w": 18,
+      "h": 88,
+      "note": "left end of the strip"
+    },
+    "ground_end_r": {
+      "file": "world3/ground_end_r.png",
+      "w": 18,
+      "h": 88,
+      "note": "right end of the strip"
+    },
+    "brick_fill": {
+      "file": "world3/brick_fill.png",
+      "w": 668,
+      "h": 84,
+      "note": "solid fill; mirrored vertically so it tiles both ways"
+    },
+    "catwalk": {
+      "file": "world3/catwalk.png",
+      "w": 192,
+      "h": 129,
+      "note": "one-way platform image for 3 tiles; deck top measured"
+    },
+    "crate_wood": {
+      "file": "world3/crate_wood.png",
+      "w": 72,
+      "h": 64,
+      "note": "breakable crate (one cell)"
+    },
+    "crate_metal": {
+      "file": "world3/crate_metal.png",
+      "w": 52,
+      "h": 64,
+      "note": "solid step block (one cell)"
+    },
+    "lamp": {
+      "file": "world3/lamp.png",
+      "w": 66,
+      "h": 76
+    },
+    "sunflowers": {
+      "file": "world3/sunflowers.png",
+      "w": 103,
+      "h": 110
+    },
+    "greenhouse_window": {
+      "file": "world3/greenhouse_window.png",
+      "w": 152,
+      "h": 130
+    },
+    "trellis_arch": {
+      "file": "world3/trellis_arch.png",
+      "w": 177,
+      "h": 150
+    },
+    "flower_pot": {
+      "file": "world3/flower_pot.png",
+      "w": 46,
+      "h": 56
+    },
+    "hose": {
+      "file": "world3/hose.png",
+      "w": 75,
+      "h": 50
+    },
+    "ladder": {
+      "file": "world3/ladder.png",
+      "w": 71,
+      "h": 120
+    },
+    "dumpster": {
+      "file": "world3/dumpster.png",
+      "w": 150,
+      "h": 100
+    },
+    "cracked": {
+      "file": "world3/cracked.png",
+      "w": 144,
+      "h": 43
+    }
+  },
+  "fill_tint": 12167620,
+  "ground_scale": 0.521,
+  "catwalk_deck_y": 22,
+  "pit": [
+    2758704,
+    787984
+  ],
+  "sky": "#f3b27a",
+  "dumpster_lid_y": 0
+}

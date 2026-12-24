@@ -1,0 +1,432 @@
+[
+  {
+    "id": "W1-L1",
+    "world": "01_DUMPSTER_DISTRICT",
+    "name": "Trash to Triumph",
+    "primary_mechanic": "Stacey/Hermes swap and snack arcs",
+    "hazard": "Mosquito dives",
+    "bonus_secret": "Alley bounce behind the first dumpster",
+    "checkpoint_count": 1,
+    "target_minutes": 3,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "mosquito",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W1-L2",
+    "world": "01_DUMPSTER_DISTRICT",
+    "name": "Rooftop Ruckus",
+    "primary_mechanic": "Vines, drainpipes and climb routes",
+    "hazard": "Loose air ducts",
+    "bonus_secret": "Hermes-only vent leading to a rooftop vault",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "mosquito",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W1-L3",
+    "world": "01_DUMPSTER_DISTRICT",
+    "name": "Buzzing Backstreets",
+    "primary_mechanic": "Enemy timing and rolls",
+    "hazard": "Mosquito patrol clusters",
+    "bonus_secret": "Vertical chimney alcove",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "mosquito",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W1-L4",
+    "world": "01_DUMPSTER_DISTRICT",
+    "name": "Shopping Cart Sprint",
+    "primary_mechanic": "Moving cart/chase with safe recoveries",
+    "hazard": "Carts and drop hazards",
+    "bonus_secret": "Extra snack chain after a high jump",
+    "checkpoint_count": 2,
+    "target_minutes": 5,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "mosquito",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W1-L5",
+    "world": "01_DUMPSTER_DISTRICT",
+    "name": "Midnight Dumpster Dash",
+    "primary_mechanic": "A mixed mechanics test",
+    "hazard": "Rooftop gaps and gnats",
+    "bonus_secret": "Alternate exit behind a laundry rope",
+    "checkpoint_count": 2,
+    "target_minutes": 6,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "mosquito",
+      "gnat"
+    ],
+    "boss_after": "Count Buzz the Mosquito"
+  },
+  {
+    "id": "W2-L1",
+    "world": "02_ENCHANTED_WOODS",
+    "name": "Branching Out",
+    "primary_mechanic": "Momentum and spring mushrooms",
+    "hazard": "Falling acorns",
+    "bonus_secret": "Tree hollow below the first bridge",
+    "checkpoint_count": 1,
+    "target_minutes": 3,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "woodpecker",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W2-L2",
+    "world": "02_ENCHANTED_WOODS",
+    "name": "Logs and Ladders",
+    "primary_mechanic": "Climb/roll navigation",
+    "hazard": "Woodpecker hammer rhythm",
+    "bonus_secret": "Secret climb after the second log",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "woodpecker",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W2-L3",
+    "world": "02_ENCHANTED_WOODS",
+    "name": "Bo’s Big Break",
+    "primary_mechanic": "Bo ride, charge and barrier breaking",
+    "hazard": "Fallen trees",
+    "bonus_secret": "Breakable stump leading to a chocolate stash",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "woodpecker",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W2-L4",
+    "world": "02_ENCHANTED_WOODS",
+    "name": "Gnat Gauntlet",
+    "primary_mechanic": "Agile dodges and small target awareness",
+    "hazard": "Gnat cloud pockets",
+    "bonus_secret": "Hermes tunnel beneath mushroom arch",
+    "checkpoint_count": 2,
+    "target_minutes": 5,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "woodpecker",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W2-L5",
+    "world": "02_ENCHANTED_WOODS",
+    "name": "Treetop Tandem",
+    "primary_mechanic": "Partner swap across branches",
+    "hazard": "Wind gusts",
+    "bonus_secret": "Bonus barrel behind hanging leaves",
+    "checkpoint_count": 2,
+    "target_minutes": 6,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "woodpecker",
+      "gnat"
+    ],
+    "boss_after": "Foreman Peck the Woodpecker"
+  },
+  {
+    "id": "W3-L1",
+    "world": "03_BROKEN_HEARTS_VILLAGE",
+    "name": "Cake Walk",
+    "primary_mechanic": "Moving awnings and bakery roofs",
+    "hazard": "Dropped pastries",
+    "bonus_secret": "Window ledge with a story page",
+    "checkpoint_count": 1,
+    "target_minutes": 3,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "parrot",
+      "seagull"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W3-L2",
+    "world": "03_BROKEN_HEARTS_VILLAGE",
+    "name": "Parrot Chorus",
+    "primary_mechanic": "Repeating sound cues",
+    "hazard": "Parrot echo patrols",
+    "bonus_secret": "Reverse the squawk pattern for a bonus door",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "parrot",
+      "seagull"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W3-L3",
+    "world": "03_BROKEN_HEARTS_VILLAGE",
+    "name": "Window Shopping",
+    "primary_mechanic": "Rooftop routes and item tosses",
+    "hazard": "Closing shutters",
+    "bonus_secret": "Alley shortcut marked by a ribbon",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "parrot",
+      "seagull"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W3-L4",
+    "world": "03_BROKEN_HEARTS_VILLAGE",
+    "name": "Chocolate Chase",
+    "primary_mechanic": "Continuous snack-run platforming",
+    "hazard": "Runaway carts",
+    "bonus_secret": "All-snack alternate finish above market",
+    "checkpoint_count": 2,
+    "target_minutes": 5,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "parrot",
+      "seagull"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W3-L5",
+    "world": "03_BROKEN_HEARTS_VILLAGE",
+    "name": "Clocktower Leap",
+    "primary_mechanic": "Precision platforms and timed lifts",
+    "hazard": "Bell sweeps",
+    "bonus_secret": "Hidden bell-platform at quarter-hour",
+    "checkpoint_count": 2,
+    "target_minutes": 6,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "parrot",
+      "seagull"
+    ],
+    "boss_after": "Repeat Pete the Parrot"
+  },
+  {
+    "id": "W4-L1",
+    "world": "04_FORGOTTEN_TUNNELS",
+    "name": "Minecart Misconduct",
+    "primary_mechanic": "Jump-on-rail timing",
+    "hazard": "Collapsing sections",
+    "bonus_secret": "Side tunnel reached from second rail",
+    "checkpoint_count": 1,
+    "target_minutes": 3,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "leech",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W4-L2",
+    "world": "04_FORGOTTEN_TUNNELS",
+    "name": "Waterworks",
+    "primary_mechanic": "Rising water and safe wall hops",
+    "hazard": "Timed water gates",
+    "bonus_secret": "Underwater bonus grotto",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "leech",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W4-L3",
+    "world": "04_FORGOTTEN_TUNNELS",
+    "name": "Cling-on Corridor",
+    "primary_mechanic": "Shake off grab enemies",
+    "hazard": "Leech ceiling traps",
+    "bonus_secret": "Hidden route over the dry pipes",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "leech",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W4-L4",
+    "world": "04_FORGOTTEN_TUNNELS",
+    "name": "Chocolate Mine",
+    "primary_mechanic": "Risk/reward collectible detours",
+    "hazard": "Falling chocolate ore",
+    "bonus_secret": "Three secret candy stacks",
+    "checkpoint_count": 2,
+    "target_minutes": 5,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "leech",
+      "gnat"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W4-L5",
+    "world": "04_FORGOTTEN_TUNNELS",
+    "name": "Falling Files",
+    "primary_mechanic": "Moving platform climb",
+    "hazard": "Loose file shelves",
+    "bonus_secret": "Hermes gap behind an office cabinet",
+    "checkpoint_count": 2,
+    "target_minutes": 6,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "leech",
+      "gnat"
+    ],
+    "boss_after": "Supervisor Slurp the Leech"
+  },
+  {
+    "id": "W5-L1",
+    "world": "05_WITCHS_CASTLE",
+    "name": "Courtyard Gatecrash",
+    "primary_mechanic": "Bo charge gauntlet and partner rescue",
+    "hazard": "Armored guards",
+    "bonus_secret": "Roof gate beyond the hedge",
+    "checkpoint_count": 1,
+    "target_minutes": 3,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "seagull",
+      "parrot",
+      "leech"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W5-L2",
+    "world": "05_WITCHS_CASTLE",
+    "name": "Stained Glass Halls",
+    "primary_mechanic": "Color-switch routes",
+    "hazard": "Fragile floors",
+    "bonus_secret": "Window reflection shortcut",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "seagull",
+      "parrot",
+      "leech"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W5-L3",
+    "world": "05_WITCHS_CASTLE",
+    "name": "Credit Grabbers",
+    "primary_mechanic": "Recover stolen snacks",
+    "hazard": "Seagull swoops",
+    "bonus_secret": "Seagull nest with torn romance page",
+    "checkpoint_count": 1,
+    "target_minutes": 4,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "seagull",
+      "parrot",
+      "leech"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W5-L4",
+    "world": "05_WITCHS_CASTLE",
+    "name": "Maze of Revisions",
+    "primary_mechanic": "Memory, switches and fake paths",
+    "hazard": "Trick doors",
+    "bonus_secret": "Correct door behind the unmarked shelf",
+    "checkpoint_count": 2,
+    "target_minutes": 5,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "seagull",
+      "parrot",
+      "leech"
+    ],
+    "boss_after": null
+  },
+  {
+    "id": "W5-L5",
+    "world": "05_WITCHS_CASTLE",
+    "name": "The Last Chapter",
+    "primary_mechanic": "Full mastery and final tower ascent",
+    "hazard": "Combined enemy patterns",
+    "bonus_secret": "Final hidden chapter page",
+    "checkpoint_count": 2,
+    "target_minutes": 6,
+    "secret_page": true,
+    "exit": "finish marker; unlock next node",
+    "enemy_types": [
+      "seagull",
+      "parrot",
+      "leech"
+    ],
+    "boss_after": "Captain Credit the Seagull; final Witch confrontation"
+  }
+]

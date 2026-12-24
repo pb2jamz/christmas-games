@@ -1,0 +1,108 @@
+{
+  "source": "art_library/5_wildwood_preserve + docs/reference/backgrounds/05_Wildwood_Preserve.png",
+  "files": {
+    "bg": {
+      "file": "world5/bg.jpg",
+      "w": 3240,
+      "h": 540,
+      "note": "background fit to 540 px + mirror for a seamless repeat"
+    },
+    "ground_top": {
+      "file": "world5/ground_top.png",
+      "w": 701,
+      "h": 88,
+      "seam_diff": 12.59,
+      "note": "repeating middle of the ground strip"
+    },
+    "ground_end_l": {
+      "file": "world5/ground_end_l.png",
+      "w": 18,
+      "h": 88,
+      "note": "left end of the strip"
+    },
+    "ground_end_r": {
+      "file": "world5/ground_end_r.png",
+      "w": 18,
+      "h": 88,
+      "note": "right end of the strip"
+    },
+    "brick_fill": {
+      "file": "world5/brick_fill.png",
+      "w": 785,
+      "h": 74,
+      "note": "solid fill; mirrored vertically so it tiles both ways"
+    },
+    "catwalk": {
+      "file": "world5/catwalk.png",
+      "w": 192,
+      "h": 65,
+      "note": "one-way platform image for 3 tiles; deck top measured"
+    },
+    "crate_wood": {
+      "file": "world5/crate_wood.png",
+      "w": 66,
+      "h": 64,
+      "note": "breakable crate (one cell)"
+    },
+    "crate_metal": {
+      "file": "world5/crate_metal.png",
+      "w": 64,
+      "h": 64
+    },
+    "dumpster": {
+      "file": "world5/dumpster.png",
+      "w": 150,
+      "h": 108,
+      "note": "spring (bounce on landing)"
+    },
+    "lantern": {
+      "file": "world5/lantern.png",
+      "w": 38,
+      "h": 64
+    },
+    "fern": {
+      "file": "world5/fern.png",
+      "w": 133,
+      "h": 80
+    },
+    "mushrooms": {
+      "file": "world5/mushrooms.png",
+      "w": 98,
+      "h": 70
+    },
+    "rocks": {
+      "file": "world5/rocks.png",
+      "w": 136,
+      "h": 70
+    },
+    "hollow_log": {
+      "file": "world5/hollow_log.png",
+      "w": 154,
+      "h": 90
+    },
+    "vine": {
+      "file": "world5/vine.png",
+      "w": 51,
+      "h": 120
+    },
+    "stump": {
+      "file": "world5/stump.png",
+      "w": 112,
+      "h": 64
+    },
+    "cracked": {
+      "file": "world5/cracked.png",
+      "w": 144,
+      "h": 43
+    }
+  },
+  "fill_tint": 12167620,
+  "ground_scale": 0.583,
+  "catwalk_deck_y": 16,
+  "dumpster_lid_y": 0,
+  "pit": [
+    1911316,
+    527365
+  ],
+  "sky": "#8fb7c9"
+}

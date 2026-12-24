@@ -1,0 +1,89 @@
+{
+  "source": "docs/reference/world_sheets/1_dumpster_district_sheet.png + docs/reference/backgrounds/01_Dumpster_District.png",
+  "files": {
+    "bg": {
+      "file": "world1/bg.jpg",
+      "w": 1918,
+      "h": 540,
+      "note": "background fit to 540 px + mirror for a seamless repeat"
+    },
+    "ground_top": {
+      "file": "world1/ground_top.png",
+      "w": 497,
+      "h": 89,
+      "seam_diff": 7.54,
+      "note": "repeating middle of the ledge strip"
+    },
+    "ground_end_l": {
+      "file": "world1/ground_end_l.png",
+      "w": 17,
+      "h": 89,
+      "note": "rounded left end of the strip"
+    },
+    "ground_end_r": {
+      "file": "world1/ground_end_r.png",
+      "w": 17,
+      "h": 89,
+      "note": "rounded right end of the strip"
+    },
+    "brick_fill": {
+      "file": "world1/brick_fill.png",
+      "w": 497,
+      "h": 37,
+      "note": "two brick courses from the strip; tiles both ways"
+    },
+    "crate_wood": {
+      "file": "world1/crate_wood.png",
+      "w": 66,
+      "h": 64,
+      "note": "breakable crate, exactly one 64 px cell tall"
+    },
+    "crate_metal": {
+      "file": "world1/crate_metal.png",
+      "w": 69,
+      "h": 62,
+      "note": "decoration"
+    },
+    "dumpster": {
+      "file": "world1/dumpster.png",
+      "w": 150,
+      "h": 122,
+      "note": "lid bounce; collision from the lid line down"
+    },
+    "catwalk": {
+      "file": "world1/catwalk.png",
+      "w": 192,
+      "h": 96,
+      "note": "one-way platform image for a 3-tile platform; deck top measured below"
+    },
+    "lamp": {
+      "file": "world1/lamp.png",
+      "w": 90,
+      "h": 62
+    },
+    "cone": {
+      "file": "world1/cone.png",
+      "w": 50,
+      "h": 58
+    },
+    "pipe_elbow": {
+      "file": "world1/pipe_elbow.png",
+      "w": 88,
+      "h": 84
+    },
+    "ledge_short": {
+      "file": "world1/ledge_short.png",
+      "w": 162,
+      "h": 87
+    },
+    "cracked": {
+      "file": "world1/cracked.png",
+      "w": 144,
+      "h": 43
+    }
+  },
+  "ground_scale": 0.62,
+  "ground_cap_px": 29,
+  "dumpster_lid_y": 0,
+  "catwalk_deck_y": 51
+}
