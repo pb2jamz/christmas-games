@@ -8,5 +8,6 @@ Each game is a static web build in its own folder:
 |---|---|
 | `rogue/` | ROGUE: The Power of Free Will (v1.3, Android) |
 | `stacey-hermes/` | Stacey & Hermes: The True Love Quest (v1.3.1, Android) |
+| `ry-and-nico/` | Ry and Nico: The Courage to Shine (v1.1.2, Android) |
 
 To add a game: copy its web build (the folder holding `index.html`) into a new folder here, check that its asset paths are relative (`./assets/...`), and add a card for it in `index.html` at the `<!-- GAMES -->` marker.
