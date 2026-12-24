@@ -37,5 +37,14 @@
   <!-- GAMES -->
 </div>
 <p class="tip">Best on an Android phone held sideways. In Chrome, tap ⋮ → <b>Add to Home screen</b> inside a game to install it full screen. It then plays offline.</p>
+<script>
+  // Each game keeps a saved copy on the phone for offline play. Opening this page asks each game
+  // to check for a newer version in the background, so a fix shows up the next time it is opened.
+  if ('serviceWorker' in navigator) {
+    for (const a of document.querySelectorAll('a.game')) {
+      navigator.serviceWorker.getRegistration(a.href).then((r) => r && r.update()).catch(() => {});
+    }
+  }
+</script>
 </body>
 </html>

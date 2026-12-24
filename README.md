@@ -7,7 +7,7 @@ Each game is a static web build in its own folder:
 | Folder | Game |
 |---|---|
 | `rogue/` | ROGUE: The Power of Free Will (v1.3, Android) |
-| `stacey-hermes/` | Stacey & Hermes: The True Love Quest (v1.3.1, Android) |
+| `stacey-hermes/` | Stacey & Hermes: The True Love Quest (v1.3.2, Android) |
 | `ry-and-nico/` | Ry and Nico: The Courage to Shine (v1.1.2, Android) |
 | `out-of-office/` | Out of Office: A Palmcrest Resort Adventure (Android) |
 
